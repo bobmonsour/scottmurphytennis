@@ -237,6 +237,18 @@
     }
   }
 
+  // Self-hosted videos in content (e.g. the contact page). Capped at 560px:
+  // the source video is only 280px wide and looks soft any larger.
+  video {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    margin-bottom: 32px;
+    border-radius: 8px;
+    background-color: #000;
+  }
+
   img.wide {
     display: block;
     width: 100vw;

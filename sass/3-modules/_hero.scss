@@ -147,13 +147,16 @@
   height: 0;
 }
 
-.hero__video iframe {
+.hero__video video {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
-}    
+  // Fill the 16:9 box like the old YouTube embed did (the video is 280x188)
+  object-fit: cover;
+  background-color: #000;
+}
 
 .hero__image {
   position: relative;

@@ -13,4 +13,6 @@ Contact Scott today for more information, or an introductory lesson at (415) 845
 
 > I’m very passionate about both teaching and playing the sport of tennis. I believe in my ability to help anyone improve their game at any stage in their development. Players who truly have the desire to improve just need the right information and encouragement.
 
-<iframe width="280" height="188" src="https://www.youtube-nocookie.com/embed/rIuk2-m_gtU?playlist=rIuk2-m_gtU&autoplay=1&loop=1&controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<video autoplay muted loop playsinline width="280" height="188" poster="/video/hero-poster.jpg" aria-label="Scott hitting his forehand and backhand on the rise">
+  <source src="/video/hero.mp4" type="video/mp4">
+</video>

@@ -54,6 +54,19 @@ document.addEventListener("DOMContentLoaded", function() {
 
 
   /* =======================
+  // Autoplaying videos (home hero, contact page): respect "reduce motion"
+  // by showing the poster instead of the loop
+  ======================= */
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelectorAll("video[autoplay]").forEach(function (video) {
+      video.removeAttribute("autoplay");
+      video.pause();
+      video.currentTime = 0;
+    });
+  }
+
+
+  /* =======================
   // LazyLoad Images
   ======================= */
   var lazyLoadInstance = new LazyLoad({

@@ -8,6 +8,7 @@ module.exports = async function (eleventyConfig) {
   // (src/images is copied to _site/images so original URLs, e.g. og:image, keep working)
   eleventyConfig.addPassthroughCopy("css");
   eleventyConfig.addPassthroughCopy("src/images");
+  eleventyConfig.addPassthroughCopy("src/video");
   eleventyConfig.addPassthroughCopy("assets");
   eleventyConfig.addPassthroughCopy("js");
   eleventyConfig.addPassthroughCopy("robots.txt");
