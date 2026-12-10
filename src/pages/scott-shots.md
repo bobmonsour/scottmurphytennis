@@ -13,7 +13,7 @@ tags: navpage
  <div class="container">
   <div class="row animate">
     {% for post in collections.posts | reverse %}
-      {{ article(post) }}
+      {{ article(post, eager=loop.first) }}
     {% endfor %}
   </div>
 </div>

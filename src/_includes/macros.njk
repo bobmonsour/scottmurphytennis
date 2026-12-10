@@ -1,9 +1,10 @@
-{% macro article(post) %}
+{# eager: load this thumbnail immediately (use for the first, above-the-fold one) #}
+{% macro article(post, eager=false) %}
   <div class="article col col-4 col-d-6 col-t-12">
     <div class="article__inner">
       <div class="article__head">
         <a class="article__image" href="{{ post.data.permalink }}">
-          <img src="{{ post.data.image }}" alt="{{ post.data.title }}">
+          <img src="{{ post.data.image }}" alt="{{ post.data.title }}"{% if eager %} loading="eager" fetchpriority="high"{% endif %}>
         </a>
       </div>
       <div class="article__content">
