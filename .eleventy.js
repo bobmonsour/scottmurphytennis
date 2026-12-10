@@ -11,6 +11,10 @@ module.exports = async function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("assets");
   eleventyConfig.addPassthroughCopy("js");
   eleventyConfig.addPassthroughCopy("robots.txt");
+  // lite-youtube-embed script, from npm (its CSS is bundled into main.css by Sass)
+  eleventyConfig.addPassthroughCopy({
+    "node_modules/lite-youtube-embed/src/lite-yt-embed.js": "js/lite-yt-embed.js",
+  });
 
   // Shortcode for the current year
   eleventyConfig.addShortcode("year", () => `${new Date().getFullYear()}`);
@@ -41,6 +45,42 @@ module.exports = async function (eleventyConfig) {
       }
       return defaultImage(tokens, idx, options, env, self);
     };
+  });
+
+  // Replace YouTube iframes with lite-youtube-embed (https://github.com/paulirish/lite-youtube-embed):
+  // a thumbnail + play link that loads the real player only when clicked, so
+  // YouTube's scripts and cookies stay off the page until then. Content keeps
+  // using normal <iframe> embeds. Iframes marked data-no-facade (the home page
+  // hero video, which must autoplay) are left alone. The lite-yt-embed script
+  // is added (deferred) only to pages that have a video.
+  const youtubeIframe =
+    /<iframe\b[^>]*\bsrc="https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]+)(?:\?([^"]*))?"[^>]*>\s*<\/iframe>/g;
+  const attr = (tag, name) => (tag.match(new RegExp(`\\b${name}="([^"]*)"`)) || [])[1];
+  eleventyConfig.addTransform("lite-youtube", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    let found = false;
+    content = content.replace(youtubeIframe, (tag, id, query = "") => {
+      if (/\bdata-no-facade\b/.test(tag)) return tag;
+      found = true;
+      // lite-youtube adds autoplay=1 itself
+      const params = query
+        .split("&")
+        .filter((p) => p && p !== "autoplay=1")
+        .join("&amp;");
+      const title = attr(tag, "title");
+      const label = title && title !== "YouTube video player" ? `Play Video: ${title}` : "Play Video";
+      return (
+        `<lite-youtube videoid="${id}"${params ? ` params="${params}"` : ""}` +
+        ` style="background-image: url('https://i.ytimg.com/vi/${id}/hqdefault.jpg');">` +
+        `<a href="https://www.youtube.com/watch?v=${id}" class="lyt-playbtn" title="Play Video">` +
+        `<span class="lyt-visually-hidden">${label}</span></a>` +
+        `</lite-youtube>`
+      );
+    });
+    if (found) {
+      content = content.replace("</head>", `<script src="/js/lite-yt-embed.js" defer></script>\n</head>`);
+    }
+    return content;
   });
 
   eleventyConfig.addPlugin(pluginRss);

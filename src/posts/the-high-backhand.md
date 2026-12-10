@@ -12,7 +12,7 @@ One of the smartest tactics you can use against virtually any player is to hit h
 
 What can you do to start playing this difficult shot more comfortably and confidently? In the last article we looked at various strategies for dealing with the high forehand, now let’s do the same on the other wing. We’ll examine how to avoid the high ball altogether, but also, how to deal with it effectively and even aggressively when you have to make higher contact.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/A5-V3Cymlb4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/A5-V3Cymlb4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>What are your options when hitting--or avoiding--high backhands?</em>
 
@@ -24,7 +24,7 @@ So there is a lot to consider. Let’s see how to decide what ball to play, base
 
 First of all, track the ball like a hawk! This is the same point we started with on the forehand and it’s equally vital on the backhand. Of course you want to track the ball in tennis on every shot, but this is especially important when you get a major shift in speed, spin, or trajectory-and all three of these usually apply on the high ball.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/sj0BURMPlMk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/sj0BURMPlMk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Track the ball like a hawk and you'll develop timing on high balls.</em>
 
@@ -34,7 +34,7 @@ Many times players panic and lose focus right at the start when they see the bal
 
 One way to deal with the high ball is to avoid hitting it altogether. The simplest alternative is just to back up and let the ball drop to a height more within your normal comfort zone. At lower levels of play this generally works well because the ball tends to be slower and have less spin, affording you time to get into good position. Just make sure you turn fully as you move back so you can execute the stroke with good technical elements. Again, in the panic mode many players don’t prepare.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/K_CrjKTA2V8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/K_CrjKTA2V8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 > Moving back or moving forward allows you to avoid a high contact point.
 
@@ -52,7 +52,7 @@ But remember to keep an eye on his actual response, as sometimes a savvy player 
 
 A more aggressive way to avoid the high ball is by hitting on the rise. Some players–think Roger Federer or Andre Agassi–prefer to play up close to the baseline and hit the ball on the way up on as many balls as possible. This strategy can be utilized equally effectively whether you hit with one or two hands.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/p-fjPqJD48I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/p-fjPqJD48I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Some players at all levels love to step in whenever possible.</em>
 
@@ -62,7 +62,7 @@ But every player needs to develop the ability to hit on the rise sometimes. You 
 
 For both two-handers and one-handers, the way to improve your ability to hit on the rise is to ease into the timing by starting around the service line. As we saw with this same exercise on the forehand, place some cones behind you to keep you from backing up.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/tJg4wo00o14" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/tJg4wo00o14" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Learn to time the ball on the rise by hitting half volleys inside the service line.</em>
 
@@ -72,7 +72,7 @@ Another ball you’ll want to practice from here is the one that lands literally
 
 My experience shows there is usually a difference here between the one-handers and the two handers and the decision to hit on the rise. The great one-handers like Federer, or even James Blake may prefer this as a strategy, but many one-handers, especially players with more extreme grips are comfortable moving back, and playing the ball higher, at or nearer the top of the bounce. Or they will opt for the slice (see below).
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ecQKEwARgGo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ecQKEwARgGo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Two-handers are often more likely to take high balls on the way up.</em>
 
@@ -84,7 +84,7 @@ Without fail they all took these balls before the top of the bounce, making cont
 
 Afterwards, when I explained that I was researching this, my two-handed friends commented to a man that this was intentional and the most comfortable and effective way of playing a potentially high bouncing ball.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/mZvG9BQ6UKg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/mZvG9BQ6UKg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Open stance is the first key to hitting high topspin drives--even for two-handers.</em<em>
 
@@ -98,7 +98,7 @@ You see this with pro players such as Nicolay Davydenko, Dimtri Tursunov and Mar
 
 Another alternative is the shot that Marat Safin is generally credited with starting at the pro level. This is the so-called “leg kick” backhand. Basically the player raises his strike zone by bending the back leg at the knee and raising it upward toward the torso, and then leaving the ground with both feet before the contact.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/J3_XsntU3to" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/J3_XsntU3to" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Advanced players can use the leg kick to elevate the strike zone.</em>
 
@@ -110,7 +110,7 @@ Once this shot became established in the pro game, you began to see it in high l
 
 If you are a one-hander, your ability to deal with the high ball will be influenced to some degree by the grip variation you use on your topspin drive. Basically the more extreme the grip, the higher the natural contact point.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/hA_nHXHH6Wk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/hA_nHXHH6Wk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Grip affects the range of comfortable contact heights on the one-hander.</em>
 
@@ -122,7 +122,7 @@ These are just the pluses and minuses of the grip styles. Even if they choose no
 
 But whatever grip style you use on your one-handed drive, eventually you will have to deal with balls above your normal comfort zone. Within limits, it’s possible to hit many of these as topspin drives, or at least high topspin loops.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ErpS9DqKNPI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/ErpS9DqKNPI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>The open stance allows you to drive up and through high balls without blocking your swing.</em>
 
@@ -132,7 +132,7 @@ Your follow through should be out and up and your non racket arm should move bac
 
 Because the racket face closes naturally during the backswing, there is danger that the racquet head will trail too far behind and below the hand as it approaches contact. If this happens, it usually results in the breakdown of the straight hitting arm structure and late contact.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/srLmegwMAYs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/srLmegwMAYs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Visualize the image of the racket head above the wrist to keep the hitting arm and racket aligned.</em>
 
@@ -146,7 +146,7 @@ The exact height where you lose your ability to handle the high ball with a driv
 
 This transition point is probably lower for the one-handers, even those with more extreme grips. What every player needs to develop is his own range of shots, and know which balls he can still drive, and which ones have to be hit with slice.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9fLa6uIhKUs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9fLa6uIhKUs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>All players need slice to deal with balls above certain heights.</em>
 
@@ -157,7 +157,7 @@ This often means some degree of grip shift from your drive to your slice. Some t
 
 The biggest variation from the basic slice we have looked at previously is in the plane of the downward swing on the higher balls. Usually it is more radically high to low. But this can vary depending on the height of the shot, and how heavy the ball is when it comes to topspin. In general, players will hit more downward when the ball is faster, higher and has more energy. This more severe swing plane is required to deal with the extra energy from the spin.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/meUiUFbQgtE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/meUiUFbQgtE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>The higher and heavier the ball, the more downward the swing.</em>
 
@@ -169,7 +169,7 @@ As the speed and weight of the ball increase, the edges come closer to parallel.
 
 We can see this in the way Roger Federer neturalizes heavy topspin balls. In this case, the swing is so steeply downward that the tip of the racket can come close to hitting the court surface.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/81FT81AWCbA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/81FT81AWCbA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>The outside edge is often higher when top players carve heavy topspin balls with slice.</em>
 
@@ -181,7 +181,7 @@ Don’t become wedded to one idea about how the slice swing plane works. There i
 
 A final important point. Always try to be aware of what your opponent is doing when you play the high ball in your backhand corner. Be careful not to get caught if he makes a delayed opportunity approach. If he does, a slice nailed right at his feet is a great play that forces him to hit a tough volley without much pace to work with. This may give you an easy pass on the next ball if it doesn’t draw an outright error.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/loJfxkU-vWw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/loJfxkU-vWw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Base your response to the high ball on your capabilities, but also your opponent.</em>
 

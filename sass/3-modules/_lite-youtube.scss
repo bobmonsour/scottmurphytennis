@@ -1,0 +1,18 @@
+/* =======================
+// YouTube videos: lite-youtube-embed
+// (markup generated in .eleventy.js; the library's own CSS is imported in main.scss)
+======================= */
+
+// Match the site's previous embedded-video look: full content width, rounded corners
+lite-youtube {
+  max-width: none;
+  margin-bottom: 32px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+// Don't apply the post/page link underline to the play button
+.post__content lite-youtube .lyt-playbtn,
+.page__content lite-youtube .lyt-playbtn {
+  border-bottom: 0;
+}

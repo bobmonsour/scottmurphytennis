@@ -10,4 +10,4 @@ Too often I see players using a topspin-oriented swing to hit a low approach sho
 
 Take a look at the video below to see an example.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/NZv-CWXHvB4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/NZv-CWXHvB4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

@@ -11,7 +11,7 @@ tags: navpage
 
 I marvel how often I do things on the court that I did when I was a junior. To me it’s representative of how important one’s early, developmental years as a tennis player are. It’s crucial to build a solid foundation in junior player’s games because what they learn early on will stay with them as long as they play. If kids get the right information and are brought along according to their age, size, and personality, they’re more likely to fall in love with tennis and continue to play over a lifetime. I try to make my instruction fun and interesting while not losing sight of the things that are required to ever improve.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/tjOsn9hJrio" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/tjOsn9hJrio" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Emma serving<em>
 
@@ -29,19 +29,19 @@ David is 13 years old. David’s improvement has been phenomenal! He has a burni
 
 Moseley and I have been working together since he was in the 2nd grade. Now he’s attending MIT and can deliver a serve at 140mph!
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/OuH1SfaZWQ8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/OuH1SfaZWQ8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Owen serving<em>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/GffWoa0HKJg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/GffWoa0HKJg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Lukas' forehand<em>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/bIFj9rROkWA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/bIFj9rROkWA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Matous serving</em>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9tXU7F8IEKE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9tXU7F8IEKE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <em>Lukas' backhand<em>
 
