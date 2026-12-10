@@ -1,0 +1,33 @@
+@use '../1-tools/grid' as *;
+
+/* Testimonials page (contentClass: testimonials in its front matter)
+   Each photo floats beside its quote. The photos are only ~325px wide, so they
+   are shown at 200px (140px on phones) to stay sharp on high-resolution screens. */
+.testimonials {
+  h2 {
+    clear: both;
+  }
+
+  picture {
+    float: left;
+    width: 200px;
+    margin: 6px 24px 16px 0;
+
+    img {
+      display: block;
+      width: 100%;
+    }
+
+    @media only screen and (max-width: $mobile) {
+      width: 140px;
+      margin-right: 16px;
+    }
+  }
+
+  // Contain the last photo's float
+  &::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+}

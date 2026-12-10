@@ -6,6 +6,7 @@ nav: Testimonials
 permalink: /testimonials/
 navweight: 5
 tags: navpage
+contentClass: testimonials
 ---
 
 ## "Scott is a master of the game of tennis."--Bob
