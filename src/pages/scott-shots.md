@@ -10,6 +10,8 @@ tags: navpage
 
 {% from "macros.njk" import article %}
 
+<h1 class="screen-reader-text">Scott Shots</h1>
+
  <div class="container">
   <div class="row animate">
     {% for post in collections.posts | reverse %}
