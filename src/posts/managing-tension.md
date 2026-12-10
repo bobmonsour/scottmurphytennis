@@ -14,7 +14,7 @@ The first thing is to simply recognize that you’re tense. The sooner you’re 
 
 Breathing properly can help immensely. I’m not a fan of the Sharapova/Azerenka “knife in the gut” shrieking but simply expelling air when you strike a ball can help alleviate tension.
 
-### Roger, relaxed...
+## Roger, relaxed...
 
 ![RogerRelaxed](/images/rf-relaxed.jpg#wide)
 

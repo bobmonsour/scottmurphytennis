@@ -18,6 +18,6 @@ Slotting on a serve is attained during the part of the model called the “pro d
 
 Learn what it feels like to slot the handle on all your shots and then move that position to contact in a way that will ensure solid ball hitting.
 
-### Roger, fully slotted...
+## Roger, fully slotted...
 
 ![RogerSlotted](/images/slotting2.jpg#wide)

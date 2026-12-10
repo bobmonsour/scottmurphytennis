@@ -55,7 +55,7 @@ The next phase involves hitting the ball to a spot on the court, typically cross
 
 The crosscourt shots that used to land short are now deeper. The down the line forehand that used to land in the alley is now well inside the line. Your passing shots have more accuracy, and so on. By trusting your mind's eye and watching the ball until after it's gone you've eliminated , many external factors that create errors.
 
-### Great Timing
+## Great Timing
 
 As important as watching the ball in this way is, it won't, in and of itself, guarantee great timing. You need to combine it with hitting the ball on the rise.
 

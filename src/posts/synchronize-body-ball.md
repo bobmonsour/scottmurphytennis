@@ -14,6 +14,6 @@ On low volleys, whenever possible, you’ll always play them better when you get
 
 The best way to practice dropping and lifting is during cooperative rallying with a partner or on a ball machine. Drop down on the bounce while putting distance between your feet and lift up as you hit and finish. Once you get your body and racquet in sync with the flight of ball you’ll notice a positive difference in the way it feels and your shot making will certainly improve.
 
-### Roger, sync'd and ready...
+## Roger, sync'd and ready...
 
 ![RogerBackhand](/images/federer-backhand.jpg#wide)

@@ -14,6 +14,6 @@ This shot is especially good for players who struggle with hitting high balls be
 
 Another nice benefit of this shot is the incredible amount of topspin it produces. A medium to higher arced shot will really explode off the ground and unless your opponent has this shot himself he’ll wish he’d stayed in bed!
 
-### Note Murray's racquet head above his hand...
+## Note Murray's racquet head above his hand...
 
 ![MurrayForehand](/images/murray_forehand.jpg#wide)

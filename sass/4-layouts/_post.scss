@@ -393,3 +393,11 @@
     }
   }
 }
+
+// Section headings in post/page content are written as "##" (h2) for correct
+// heading order, but keep the smaller h3 size they had when written as "###".
+// :not([class]) leaves classed headings (e.g. the 404 page's .error__title) alone.
+.post__content h2:not([class]),
+.page__content h2:not([class]) {
+  font-size: $font-size-h3;
+}

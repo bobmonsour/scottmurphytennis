@@ -24,6 +24,6 @@ A lack of readiness is an all too common trait in many tennis players. It’s th
 
 8. **RELAX**: There’s no better way to hit a tennis ball than when you’re relaxed regardless of what you plan to do with it. When you practice great readiness the opportunity to relax is increases tremendously because you’ll generally have more time. Utilize that time by relaxing. Exhale when you hit the ball and allow your body to perform without anxiety.
 
-### We need to relax like Roger...
+## We need to relax like Roger...
 
 ![Relax](/images/federer-relaxed.jpg)

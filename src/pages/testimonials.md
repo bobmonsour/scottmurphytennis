@@ -8,7 +8,7 @@ navweight: 5
 tags: navpage
 ---
 
-### "Scott is a master of the game of tennis."--Bob
+## "Scott is a master of the game of tennis."--Bob
 
 ![TestimonialBobF](/images/testimonial-bobf.jpg)
 
@@ -16,7 +16,7 @@ tags: navpage
 
 His knowledge of technique and strategy are superb. As a teacher, he is patient, always upbeat and encouraging, and wise. He will help you to discover your own keys to mastery. He is also a kind and supportive person, with very helpful insights for the mental aspects of the game. If you want to learn the game or simply improve, a few lessons with Scott is a great place to start!”
 
-### “The most committed and devoted tennis teacher you may ever meet.” --Yahvey
+## “The most committed and devoted tennis teacher you may ever meet.” --Yahvey
 
 ![TestimonialYahvey](/images/testimonial-yahvey.jpg)
 
@@ -24,7 +24,7 @@ His knowledge of technique and strategy are superb. As a teacher, he is patient,
 
 Whether you are a beginner who is looking to get introduced to this great game, or a seasoned player who wants to polish their tennis strokes, I can heartily recommend Scott to you as the most committed and devoted tennis teacher you may ever meet.”
 
-### “Scott helped me in my desire to become a real tennis player.” --Marco
+## “Scott helped me in my desire to become a real tennis player.” --Marco
 
 ![TestimonialMarco](/images/testimonial-marco.jpg)
 
@@ -42,7 +42,7 @@ Whether you are a beginner who is looking to get introduced to this great game, 
 
 My best regards to all, and I am 100 % sure of what I have wrote here above.”
 
-### “His method is so much better than anybody else.” --Mike
+## “His method is so much better than anybody else.” --Mike
 
 ![TestimonialLaylaAndMike](/images/testimonial-layla-and-mike.jpg)
 
@@ -50,25 +50,25 @@ My best regards to all, and I am 100 % sure of what I have wrote here above.”
 
 “I’ve taken lessons with Scott since 4th grade, so 6 years now. The great thing about him is that no matter what problem you come to him with, he always knows the right way to fix it and won’t give up until you have it down, no matter how long it takes you. He’s helped me make the varsity team at University High School and have an almost undefeated record of 19-1, and without him really it wouldn’t have been possible.” --Layla
 
-### “Scott has made a HUGE difference in my game.” --John
+## “Scott has made a HUGE difference in my game.” --John
 
 ![TestimonialJohn](/images/testimonial-john.jpg)
 
 “Scott has made a HUGE difference in my game, greatly increasing the consistency and depth of my ground strokes and totally reworking my service motion. He’s great at communicating, in simple and easy-to-understand terms, the proper fundamentals and then getting you to execute them correctly in short order. He’s also very enjoyable to work with.”
 
-### “I feel fortunate.” --Tony
+## “I feel fortunate.” --Tony
 
 ![TestimonialTony](/images/testimonial-tony.jpg)
 
 “As Scott’s oldest client – by both age and tenure – I can only say that I feel fortunate to have had the luxury of being the beneficiary of the knowledge of a tennis professional who is both passionate about his sport and possesses the unique ability to communicate that passion to his students.”
 
-### “Scott consistently helped me raise the level of my game.” --Louani
+## “Scott consistently helped me raise the level of my game.” --Louani
 
 ![TestimonialLouani](/images/testimonial-louani.jpg)
 
 “I’ve had the good fortune to spend many hours on the tennis court with Scott, both playing and teaching, and off (he is my brother-in-law). Scott consistently helped me raise the level of my game when I was a nationally-ranked junior tennis player and a singles and doubles starter for a Division I tennis program. Scott’s deep knowledge of the sport, coupled with his competitive play, ensured that every hitting session with him would, and did, improve my skills and keep me match tough. His passion for and dedication to the game are unmatched; simply put, Scott is not only an excellent teacher, but also a lifelong student of the sport. I can always count on him, with his network of tennis professionals and enthusiasts, to give me the best information on developments in the tennis world — from gear, to strokes, to strategy.”
 
-### “I can honestly say that I have never enjoyed the game of tennis more than I do now after having worked with Scott.” --Bob
+## “I can honestly say that I have never enjoyed the game of tennis more than I do now after having worked with Scott.” --Bob
 
 ![TestimonialBobM](/images/testimonial-bobm.jpg)
 

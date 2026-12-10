@@ -20,7 +20,7 @@ The topic of the high ball is actually more complex on the backhand side than th
 
 So there is a lot to consider. Let’s see how to decide what ball to play, based on an understanding of your style, your capabilities and your limitations. This includes not only how many hands you use, but also, the impact of grips, stances, court positioning, and awareness of what your opponent is doing.
 
-### Ball tracking
+## Ball tracking
 
 First of all, track the ball like a hawk! This is the same point we started with on the forehand and it’s equally vital on the backhand. Of course you want to track the ball in tennis on every shot, but this is especially important when you get a major shift in speed, spin, or trajectory-and all three of these usually apply on the high ball.
 
@@ -30,7 +30,7 @@ First of all, track the ball like a hawk! This is the same point we started with
 
 Many times players panic and lose focus right at the start when they see the ball will be high. They end up concluding that the ball is too difficult or impossible. But if you simply relax and observed the flight closely, you will develop a feel for the high ball and sense of the difference in the timing of the shot. This is a prerequisite for executing any of your technical options. As you’ll see there are many possible ways to proceed.
 
-### Avoidance
+## Avoidance
 
 One way to deal with the high ball is to avoid hitting it altogether. The simplest alternative is just to back up and let the ball drop to a height more within your normal comfort zone. At lower levels of play this generally works well because the ball tends to be slower and have less spin, affording you time to get into good position. Just make sure you turn fully as you move back so you can execute the stroke with good technical elements. Again, in the panic mode many players don’t prepare.
 
@@ -48,7 +48,7 @@ If your opponent stays back there’s absolutely nothing wrong with responding t
 
 But remember to keep an eye on his actual response, as sometimes a savvy player will sneak in as you retreat, hoping to take advantage of all the court you’ve left open. When this happens your best bet is to just increase the height of the shot you were about to hit and make it a lob.
 
-### Take the ball on the rise
+## Take the ball on the rise
 
 A more aggressive way to avoid the high ball is by hitting on the rise. Some players–think Roger Federer or Andre Agassi–prefer to play up close to the baseline and hit the ball on the way up on as many balls as possible. This strategy can be utilized equally effectively whether you hit with one or two hands.
 
@@ -106,7 +106,7 @@ It actually looks similar to the launch on the serve, or what high level players
 
 Once this shot became established in the pro game, you began to see it in high level junior play as well. It definitely requires a level of athleticism beyond the other alternatives though, so be realistic about your capabilities and level before deciding that this is the option for you.
 
-### One Handers
+## One Handers
 
 If you are a one-hander, your ability to deal with the high ball will be influenced to some degree by the grip variation you use on your topspin drive. Basically the more extreme the grip, the higher the natural contact point.
 
@@ -138,7 +138,7 @@ Because the racket face closes naturally during the backswing, there is danger t
 
 To avoid this I like too use the mental image of the racquet head being above your hand at contact. The power of the image is that it gets the hand and the racket head to the contact point at the right time.
 
-### Slice Alternative
+## Slice Alternative
 
 At some point whether you hit with one-hand or two, all players will have to change strategies and slice higher balls. This can be a very effective strategic play as well, even on balls that you might still be able to drive.
 
@@ -177,7 +177,7 @@ But an important point to notice is that the followthrough continues up and arou
 
 Don’t become wedded to one idea about how the slice swing plane works. There is a lot of diversity in the speed and angle of the swing, even in the pro game. Experiment to find how much to swing downward and when on the various high balls you face at your level. One mistake at the club level is to try to imitate the radical downward swing paths of the top players with the result that the ball loses too much pace and floats-even when the player is trying to hit through and create a flatter shot.
 
-### Your Opponent
+## Your Opponent
 
 A final important point. Always try to be aware of what your opponent is doing when you play the high ball in your backhand corner. Be careful not to get caught if he makes a delayed opportunity approach. If he does, a slice nailed right at his feet is a great play that forces him to hit a tough volley without much pace to work with. This may give you an easy pass on the next ball if it doesn’t draw an outright error.
 
@@ -189,7 +189,7 @@ Often, if your opponent stays back, he’ll try to position himself to hit insid
 
 So there we have a wide range of options. I can’t stress enough that there are a variety of plays that take into account your ability, your opponent’s, the match up, and the specific tactical situation. That’s why complete players work so hard to develop their skills and confidence on all these shots. It’s a great feeling not to fear the high ball and believe you can turn it to your advantage in a match. Try out these approaches and see if you don’t feel that way too.
 
-### Even Richard Gasquet uses the slice backhand from time to time...
+## Even Richard Gasquet uses the slice backhand from time to time...
 
 ![Gasquet-slice](/images/gasquet-slice.jpg#wide)
 

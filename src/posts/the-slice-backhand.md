@@ -23,6 +23,6 @@ Edge up, outside in, smooth continuous swing to conclusion
 
 By the way, in a more condensed version, everything above applies to the backhand volley.
 
-### James Blake has his outside edge up...just like Rafa...
+## James Blake has his outside edge up...just like Rafa...
 
 ![BlakeSlice](/images/james-blake-slice-backhand.jpg#wide)
