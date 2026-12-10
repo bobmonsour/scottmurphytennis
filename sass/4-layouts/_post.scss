@@ -234,7 +234,7 @@
     }
   }
 
-  img[src$='#wide'] {
+  img.wide {
     display: block;
     width: 100vw;
     max-width: none;

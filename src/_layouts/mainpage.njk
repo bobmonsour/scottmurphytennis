@@ -8,7 +8,7 @@ layout: default.njk
       {%if image %}
         <div class="col col-12">
           <div class="page-image">
-            <img class="lazy" data-src="{{image}}" alt="{{title}}">
+            <img src="{{image}}" alt="{{title}}" loading="eager" fetchpriority="high" sizes="(max-width: 1140px) 100vw, 1140px">
           </div>
         </div>
       {% endif %}

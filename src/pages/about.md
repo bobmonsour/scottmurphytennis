@@ -17,8 +17,8 @@ Contact Scott today for more information, or an introductory lesson at (415) 845
 
 <div class="gallery-box">
   <div class="gallery">
-    <img src="/images/scott-and-johnc.jpg">
-    <img src="/images/scott-and-bruce.jpg">
+    <img src="/images/scott-and-johnc.jpg" alt="Scott with doubles partner John Caletti">
+    <img src="/images/scott-and-bruce.jpg" alt="Scott at Wimbledon with Bruce Jenkins">
   </div>
 </div>
 <em>Left: Scott with doubles partner John Caletti after a victory at the Northern California Divisionals. Right: Scott at Wimbledon with college roommate and lifelong pal Bruce Jenkins, renowned San Francisco Chronicle sportswriter and author.</em>
