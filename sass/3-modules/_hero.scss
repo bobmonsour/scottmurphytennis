@@ -156,6 +156,8 @@
   // Fill the 16:9 box like the old YouTube embed did (the video is 280x188)
   object-fit: cover;
   background-color: #000;
+  // Match the rounded corners of the site's other images and videos
+  border-radius: 8px;
 }
 
 .hero__image {
