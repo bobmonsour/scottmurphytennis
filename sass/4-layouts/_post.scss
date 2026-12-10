@@ -282,7 +282,7 @@
     border-radius: 8px;
     background: var(--background-alt-color);
 
-    i {
+    .ion {
       transition: transform .25s;
       will-change: transform;
     }
@@ -290,7 +290,7 @@
     &:hover {
       color: var(--heading-font-color);
 
-      i {
+      .ion {
         transform: scale(1.1);
       }
     }

@@ -6,7 +6,7 @@
   "scripts": {
     "watch:sass": "sass --watch sass:_site/css",
     "watch:eleventy": "eleventy --serve",
-    "build:sass": "sass --no-source-map sass:_site/css",
+    "build:sass": "sass --no-source-map --style=compressed sass:_site/css",
     "build:eleventy": "eleventy",
     "start": "cross-env ELEVENTY_ENV=dev npm-run-all --parallel watch:*",
     "build": "cross-env ELEVENTY_ENV=prod npm-run-all build:sass build:eleventy",
@@ -22,6 +22,7 @@
     "@11ty/eleventy": "^3.1.8",
     "@11ty/eleventy-img": "^7.1.1",
     "@11ty/eleventy-plugin-rss": "^1.1.2",
+    "@fontsource-variable/jost": "^5.3.1",
     "cross-env": "^7.0.3",
     "lite-youtube-embed": "^0.4.0",
     "npm-run-all": "^4.1.5",

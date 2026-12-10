@@ -1,0 +1,15 @@
+/* =======================
+// Icons: inline SVGs from Ionicons 4.2.2, output by the {% icon %} shortcode
+// in .eleventy.js. Sized by font-size and coloured by color, like the icon font they replace.
+======================= */
+
+.ion {
+  // content-box: padding on an icon (e.g. .icon__menu) must not shrink the glyph,
+  // matching how the icon font behaved
+  box-sizing: content-box;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+  vertical-align: middle;
+}

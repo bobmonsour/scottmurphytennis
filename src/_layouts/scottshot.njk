@@ -50,12 +50,12 @@ layout: default.njk
           <a class="share__link share__twitter"
             href="https://twitter.com/intent/tweet?text={{ title | safe }}&url={{ page.url }}"
             onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;"
-            title="Share on Twitter" rel="nofollow"><i class="ion ion-logo-twitter"></i></a>
+            title="Share on Twitter" rel="nofollow">{% icon "logo-twitter" %}</a>
         </li>
         <li class="share__item">
           <a class="share__link share__facebook" href="https://www.facebook.com/sharer/sharer.php?u={{ page.url }}"
             onclick="window.open(this.href, 'pop-up', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;"
-            title="Share on Facebook" rel="nofollow"><i class="ion ion-logo-facebook"></i></a>
+            title="Share on Facebook" rel="nofollow">{% icon "logo-facebook" %}</a>
         </li>
       </ul>
     </div>

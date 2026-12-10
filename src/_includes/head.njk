@@ -24,20 +24,13 @@
   <meta property="og:description" content="{{ site.description }}">
   <meta property="og:image" content="{{ image }}">
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.gstatic.com">
-
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700;900&display=swap" as="style">
-
-  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700;900&display=swap" rel="stylesheet">
-
-
-  <!-- Ionicons -->
-  <link rel="preload" href="https://unpkg.com/ionicons@4.2.2/dist/css/ionicons.min.css" as="style">
-
-  <link href="https://unpkg.com/ionicons@4.2.2/dist/css/ionicons.min.css" rel="stylesheet">
+  <!-- Fonts: self-hosted Jost, declared in main.css -->
+  <link rel="preload" href="/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 
   <link rel="stylesheet" href="/css/main.css">
+
+  <script src="/js/scripts.js" defer></script>
+  <script src="/js/common.js" defer></script>
 
   <script>
     {% if site.color_scheme == "auto" %}
